@@ -1,0 +1,10 @@
+{
+  "name": "k8s-manifest-lint",
+  "version": "0.1.1",
+  "type": "module",
+  "description": "YAML policy checker for Kubernetes resource limits and probes",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "node --test dist/*.test.js"
+  }
+}
