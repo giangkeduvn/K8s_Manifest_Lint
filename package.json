@@ -1,6 +1,6 @@
 {
   "name": "k8s-manifest-lint",
-  "version": "0.9.3",
+  "version": "0.9.4",
   "type": "module",
   "description": "YAML policy checker for Kubernetes resource limits and probes",
   "scripts": {
